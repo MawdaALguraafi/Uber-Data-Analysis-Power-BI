@@ -1,42 +1,24 @@
-# E-Commerce Customer Behavior Dashboard
+# Uber Rides & Revenue Dashboard
 
-A data-driven dashboard providing actionable insights into customer behavior, sales trends, and purchasing patterns for e-commerce businesses.
+This repository contains an interactive Power BI dashboard analyzing Uber ride data for 2024. The dashboard provides valuable insights into booking trends, revenue performance, vehicle usage, and customer behavior.
 
-## 📊 Key Insights
+## 📊 Key Features
 
-1. **Total Sales Overview**
-   - Total Sales: 220.14K
-   - Average Product Rating: 3.03
-   - Customers: 807
-   - Return Rate: 64.68%
+1. **Rides & Revenue Analysis**
+   - Total Booking Value by Vehicle Type — Compares revenue across different Uber vehicle categories.
+   - Vehicle-Specific Metrics — Displays total ride distance, average driver rating, and average vehicle arrival time for the selected vehicle type.
 
-2. **Customer Satisfaction**
-   - Compares satisfaction across purchase types: wants-based, impulsive, need-based, planned.
+2. **Bookings Overview**
+   - Total, Completed, Cancelled, and Incomplete Bookings with real-time counts.
+   - Bookings by Status — Visual breakdown of ride completion and cancellation reasons.
+   - Bookings by Payment Method — Analysis of preferred customer payment options.
+   - Monthly Booking Trends — Tracks booking activity over time to identify seasonal patterns.
 
-3. **Social Media Impact**
-   - Analyzes how ad engagement and social influence affect sales.
+## 📅 Filters
 
-4. **Sales by Category**
-   - Breakdowns for Jewelry, Sports, Toys, Software, Food, Health Care, and more.
+- Date Range Filter — Allows analysis for specific timeframes in 2024.
 
-5. **Monthly Sales Trends**
-   - Reveals seasonal shifts and growth patterns.
+## 🛠 Tools Used
 
-## 🎯 Filters for Custom Analysis
-
-- Month
-- Gender
-- Purchase Category
-- Purchase Channel
-
-## 💡 Use Cases
-
-- Detect emerging trends in customer behavior.
-- Refine marketing and product strategies.
-- Enhance customer satisfaction and retention.
-
-## 🛠 Technologies
-
-- Visualization: Power BI / Tableau / Matplotlib
-- Data Processing: Python, SQL, Excel
-- Source: E-commerce sales dataset
+- Power BI for data visualization
+- Dataset: Uber ride and revenue data (2024)
